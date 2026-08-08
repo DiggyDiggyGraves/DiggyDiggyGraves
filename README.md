@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi there, I'm Andrew! 👋
 
-<!--
-**DiggyDiggyGraves/DiggyDiggyGraves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer working with Python, Linux environments, and full-stack applications. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack & Tools
+* **Languages & Frameworks:** Python, FastAPI, React, Vite, JavaScript
+* **Environments & OS:** Linux / Debian, Chromebook, Termux
+* **Databases & Backends:** SQLite, REST APIs
+* **Version Control:** Git & GitHub (`DiggyDiggyGraves`)
+
+---
+
+### 🚀 Featured Projects
+* **[Prediction Dashboard](https://github.com/DiggyDiggyGraves/prediction-dashboard):** A full-stack machine learning prediction pipeline featuring a FastAPI backend and a React/Vite frontend.
+
+---
+
+### 📊 GitHub Stats
+![DiggyDiggyGraves's GitHub stats](https://github-readme-stats.vercel.app/api?username=DiggyDiggyGraves&show_icons=true&theme=radical)
